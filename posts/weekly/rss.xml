@@ -4,10 +4,87 @@
         <title>Packit Weekly</title>
         <link>https://packit.dev/posts/weekly</link>
         <description>Weekly updates by Packit</description>
-        <lastBuildDate>Tue, 29 Sep 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Week 47 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-47</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-47</guid>
+            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 47 (November 18th – November 24th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-47-november-18th--november-24th">Week 47 (November 18th – November 24th)<a href="#week-47-november-18th--november-24th" class="hash-link" aria-label="Direct link to Week 47 (November 18th – November 24th)" title="Direct link to Week 47 (November 18th – November 24th)">​</a></h2><ul><li>Two environment variables <code>PACKIT_PACKAGE_KEY</code> and <code>PACKIT_COPR_CHROOT</code> have been added for upstream test jobs. <code>PACKIT_PACKAGE_KEY</code> represents the <code>package</code> currently being evaluated in the <code>.packit.yaml</code> config file's <code>packages</code>. <code>PACKIT_COPR_CHROOT</code> represents the Copr chroot that is currently being tested. (<a href="https://github.com/packit/packit-service/pull/3219" target="_blank" rel="noopener noreferrer">packit-service#3219</a>)</li><li>We have fixed the submission of Copr dist-git builds from forks. The previous implementation led to the incorrect project being cloned for the build (the original repo and not the fork). (<a href="https://github.com/packit/packit-service/pull/3224" target="_blank" rel="noopener noreferrer">packit-service#3224</a>)</li></ul>]]></content:encoded>
+            <author>akucerov@redhat.com (Alžběta Kučerová)</author>
+            <category>2026-November</category>
+            <category>2026</category>
+            <category>November</category>
+        </item>
+        <item>
+            <title><![CDATA[Week 46 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-46</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-46</guid>
+            <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 46 (November 14th – November 20th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-46-november-14th--november-20th">Week 46 (November 14th – November 20th)<a href="#week-46-november-14th--november-20th" class="hash-link" aria-label="Direct link to Week 46 (November 14th – November 20th)" title="Direct link to Week 46 (November 14th – November 20th)">​</a></h2><ul><li>In the Packit dashboard, you can now click a Testing Farm run’s pipeline ID to check its current state before the results link is available. (<a href="https://github.com/packit/dashboard/pull/551" target="_blank" rel="noopener noreferrer">dashboard#551</a>)</li></ul>]]></content:encoded>
+            <author>dkricka@redhat.com (Dalibor Kříčka)</author>
+            <category>2026-November</category>
+            <category>2026</category>
+            <category>November</category>
+        </item>
+        <item>
+            <title><![CDATA[Week 45 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-45</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-45</guid>
+            <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 45 (November 3rd – November 9th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-45-november-3rd--november-9th">Week 45 (November 3rd – November 9th)<a href="#week-45-november-3rd--november-9th" class="hash-link" aria-label="Direct link to Week 45 (November 3rd – November 9th)" title="Direct link to Week 45 (November 3rd – November 9th)">​</a></h2><ul><li>Fedora review has been added as an optional CI check on dist-git pull requests.
+It doesn't run by default, to trigger it add <code>/packit-ci test fedora-review</code> comment.
+(<a href="https://github.com/packit/packit-service/pull/3201" target="_blank" rel="noopener noreferrer">packit-service#3201</a>)</li></ul>]]></content:encoded>
+            <author>nforro@redhat.com (Nikola Forró)</author>
+            <category>2026-November</category>
+            <category>2026</category>
+            <category>November</category>
+        </item>
+        <item>
+            <title><![CDATA[Week 42 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-42</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-42</guid>
+            <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 42 (October 14th – October 20th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-42-october-14th--october-20th">Week 42 (October 14th – October 20th)<a href="#week-42-october-14th--october-20th" class="hash-link" aria-label="Direct link to Week 42 (October 14th – October 20th)" title="Direct link to Week 42 (October 14th – October 20th)">​</a></h2><ul><li>Packit now supports submitting Copr builds from dist-git repositories.
+(<a href="https://github.com/packit/packit-service/pull/3208" target="_blank" rel="noopener noreferrer">packit-service#3208</a>)</li><li>Testing Farm requests targeting RHEL 9 or RHEL 10 now use the appropriate nightly compose automatically.
+(<a href="https://github.com/packit/packit-service/pull/3209" target="_blank" rel="noopener noreferrer">packit-service#3209</a>)</li></ul>]]></content:encoded>
+            <author>dkricka@redhat.com (Dalibor Kříčka)</author>
+            <category>2026-October</category>
+            <category>2026</category>
+            <category>October</category>
+        </item>
+        <item>
+            <title><![CDATA[Week 41 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-41</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-41</guid>
+            <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 41 (October 7th – October 13th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-41-october-7th--october-13th">Week 41 (October 7th – October 13th)<a href="#week-41-october-7th--october-13th" class="hash-link" aria-label="Direct link to Week 41 (October 7th – October 13th)" title="Direct link to Week 41 (October 7th – October 13th)">​</a></h2><ul><li>Pull requests created by Packit in Fedora dist-git now contain information in their descriptions that Packit force-pushes to its own PR branches when a new upstream PR lands. (<a href="https://github.com/packit/packit/pull/2780" target="_blank" rel="noopener noreferrer">packit#2780</a>)</li></ul>]]></content:encoded>
+            <author>akucerov@redhat.com (Alžběta Kučerová)</author>
+            <category>2026-October</category>
+            <category>2026</category>
+            <category>October</category>
+        </item>
+        <item>
+            <title><![CDATA[Week 40 in Packit]]></title>
+            <link>https://packit.dev/posts/weekly/2026/week-40</link>
+            <guid>https://packit.dev/posts/weekly/2026/week-40</guid>
+            <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Week 40 (September 29th – October 5th)]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorWithStickyNavbar_LWe7" id="week-40-september-29th--october-5th">Week 40 (September 29th – October 5th)<a href="#week-40-september-29th--october-5th" class="hash-link" aria-label="Direct link to Week 40 (September 29th – October 5th)" title="Direct link to Week 40 (September 29th – October 5th)">​</a></h2><ul><li>Log Detective runs are now grouped by trigger on the overview page.
+(<a href="https://github.com/packit/dashboard/pull/544" target="_blank" rel="noopener noreferrer">packit/dashboard#544</a>)</li></ul>]]></content:encoded>
+            <author>mmassari@redhat.com (Maja Massarini)</author>
+            <category>2026-September</category>
+            <category>2026</category>
+            <category>September</category>
+        </item>
         <item>
             <title><![CDATA[Week 39 in Packit]]></title>
             <link>https://packit.dev/posts/weekly/2026/week-39</link>
